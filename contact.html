@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>צור קשר | BabySave™ | בייבי סייב™</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="container header-container">
+    <div class="logo-area">
+      <span class="logo-main">BabySave™</span>
+      <span class="logo-sub">בייבי סייב™</span>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">דף הבית</a></li>
+        <li><a href="terms.html">תנאי שימוש</a></li>
+        <li><a href="privacy.html">מדיניות פרטיות</a></li>
+        <li><a href="refunds.html">מדיניות החזרות</a></li>
+        <li><a href="accessibility.html">נגישות</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h1>צור קשר | BabySave™ | בייבי סייב™</h1>
+    <p>
+      אנחנו כאן לכל שאלה, בקשה או תמיכה.  
+      השירות המהיר ביותר הוא דרך הצ’אט החי — זמין בפינה הימנית התחתונה של האתר.
+    </p>
+
+    <p>
+      אם ברצונך לפתוח את הצ’אט עכשיו, לחץ על הכפתור הבא:
+    </p>
+
+    <button class="btn btn-primary" onclick="openChatFromContact()">
+      פתח צ'אט חי
+    </button>
+
+    <script>
+      function openChatFromContact() {
+        if (window.Tawk_API && typeof window.Tawk_API.maximize === "function") {
+          window.Tawk_API.maximize();
+        } else {
+          alert("הצ'אט ייפתח כאן כאשר יחובר Tawk.to");
+        }
+      }
+    </script>
+
+    <hr style="margin:40px 0;">
+
+    <h2>אפשרויות נוספות</h2>
+    <p>אם אינך מעוניין להשתמש בצ’אט, ניתן לפנות אלינו גם בדרכים הבאות:</p>
+
+    <ul>
+      <li>דוא"ל: (נוסיף בהמשך)</li>
+      <li>טלפון: (נוסיף בהמשך)</li>
+    </ul>
+
+  </div>
+</section>
+
+<footer class="main-footer">
+  <div class="container footer-container">
+    <div class="footer-brand">
+      <h3>BabySave™ | בייבי סייב™</h3>
+      <p>הגנה חכמה ופשוטה על תינוקות בבית.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>קישורים שימושיים</h4>
+      <ul>
+        <li><a href="terms.html">תנאי שימוש</a></li>
+        <li><a href="privacy.html">מדיניות פרטיות</a></li>
+        <li><a href="refunds.html">מדיניות החזרות</a></li>
+        <li><a href="accessibility.html">נגישות</a></li>
+        <li><a href="contact.html">צור קשר</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 BabySave™ | בייבי סייב™ – כל הזכויות שמורות.</p>
+  </div>
+</footer>
+
+</body>
+</html>

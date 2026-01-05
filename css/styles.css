@@ -1,0 +1,487 @@
+/* --------------------------------------------------
+   בסיס האתר
+-------------------------------------------------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Heebo', sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+  direction: rtl;
+  text-align: right;
+  line-height: 1.6;
+}
+
+/* צבעי מותג */
+:root {
+  --primary: #1F3A5F;      /* כחול כהה */
+  --secondary: #F2C94C;    /* זהב עדין */
+  --light-bg: #E8F1F8;     /* תכלת אפור */
+  --dark-text: #333333;
+  --radius: 14px;
+}
+
+/* --------------------------------------------------
+   מבנה כללי
+-------------------------------------------------- */
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 2.2rem;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+/* --------------------------------------------------
+   כפתורים
+-------------------------------------------------- */
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #162a44;
+}
+
+.btn-secondary {
+  background-color: var(--secondary);
+  color: #000;
+}
+
+.btn-secondary:hover {
+  background-color: #e0b645;
+}
+
+.btn-large {
+  font-size: 1.2rem;
+  padding: 18px 36px;
+}
+
+/* --------------------------------------------------
+   תפריט עליון
+-------------------------------------------------- */
+
+.main-header {
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-main {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.logo-sub {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--dark-text);
+  font-weight: 500;
+}
+
+.main-nav a:hover {
+  color: var(--primary);
+}
+
+/* --------------------------------------------------
+   Hero Section
+-------------------------------------------------- */
+
+.hero-section {
+  background: linear-gradient(to bottom, #ffffff, var(--light-bg));
+  padding: 100px 0;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-content h1 {
+  font-size: 2.6rem;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.hero-bullets li {
+  margin-bottom: 8px;
+}
+
+.hero-image-placeholder {
+  width: 350px;
+  height: 350px;
+  background-color: #d9e6f2;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+}
+
+/* --------------------------------------------------
+   גרידים (בעיה, פתרון, יתרונות וכו')
+-------------------------------------------------- */
+
+.problem-grid,
+.safety-grid,
+.benefits-grid,
+.steps-grid,
+.pricing-grid,
+.reviews-grid,
+.faq-list {
+  display: grid;
+  gap: 25px;
+}
+
+.problem-grid {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.safety-grid {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.benefits-grid {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.steps-grid {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.pricing-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.review-item,
+.faq-item,
+.problem-item,
+.safety-item,
+.benefit-item,
+.step-item,
+.pricing-card {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: var(--radius);
+  border: 1px solid #e0e0e0;
+  transition: 0.3s;
+}
+
+.review-item:hover,
+.faq-item:hover,
+.problem-item:hover,
+.safety-item:hover,
+.benefit-item:hover,
+.step-item:hover,
+.pricing-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* --------------------------------------------------
+   כפתור צ'אט עגול
+-------------------------------------------------- */
+
+.chat-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 60px;
+  height: 60px;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 26px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: 0.3s;
+  z-index: 2000;
+}
+
+.chat-btn:hover {
+  background-color: #162a44;
+}
+
+/* --------------------------------------------------
+   כפתור נגישות
+-------------------------------------------------- */
+
+.accessibility-btn {
+  position: fixed;
+  bottom: 25px;
+  left: 25px;
+  width: 60px;
+  height: 60px;
+  background-color: var(--secondary);
+  color: black;
+  border: none;
+  border-radius: 50%;
+  font-size: 28px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: 0.3s;
+  z-index: 2000;
+}
+
+.accessibility-btn:hover {
+  background-color: #e0b645;
+}
+
+/* --------------------------------------------------
+   פוטר
+-------------------------------------------------- */
+
+.main-footer {
+  background-color: var(--primary);
+  color: white;
+  padding: 60px 0 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.footer-links a {
+  color: #f2f2f2;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* --------------------------------------------------
+   רספונסיביות
+-------------------------------------------------- */
+
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .main-nav {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: block;
+  }
+}
+
+/* --------------------------------------------------
+   עיצוב תפריט נגישות צף
+-------------------------------------------------- */
+
+.accessibility-menu {
+  position: fixed;
+  bottom: 100px;
+  left: 25px;
+  width: 260px;
+  background-color: #ffffff;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  padding: 20px;
+  z-index: 3000;
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid #ddd;
+}
+
+.accessibility-menu.open {
+  display: flex;
+}
+
+.accessibility-menu h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: var(--primary);
+  text-align: center;
+}
+
+.accessibility-menu button {
+  padding: 10px;
+  border-radius: var(--radius);
+  border: none;
+  background-color: var(--light-bg);
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.accessibility-menu button:hover {
+  background-color: #d4e4ef;
+}
+
+.accessibility-menu .reset-btn {
+  background-color: #ffdddd;
+  color: #a40000;
+}
+
+.accessibility-menu .reset-btn:hover {
+  background-color: #ffcccc;
+}
+
+/* --------------------------------------------------
+   מצב ניגודיות גבוהה
+-------------------------------------------------- */
+
+body.high-contrast {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+body.high-contrast a {
+  color: #ffff00 !important;
+}
+
+body.high-contrast .btn-primary {
+  background-color: #ffff00 !important;
+  color: #000 !important;
+}
+
+body.high-contrast .btn-secondary {
+  background-color: #ffffff !important;
+  color: #000 !important;
+}
+
+body.high-contrast .section,
+body.high-contrast .pricing-card,
+body.high-contrast .review-item,
+body.high-contrast .faq-item,
+body.high-contrast .problem-item,
+body.high-contrast .safety-item,
+body.high-contrast .benefit-item,
+body.high-contrast .step-item {
+  background-color: #111 !important;
+  border-color: #444 !important;
+}
+
+/* --------------------------------------------------
+   הדגשת קישורים
+-------------------------------------------------- */
+
+body.highlight-links a {
+  text-decoration: underline !important;
+  font-weight: 700 !important;
+  color: #005eff !important;
+}
+
+/* --------------------------------------------------
+   מצב קריאה (רקע רך, טקסט כהה)
+-------------------------------------------------- */
+
+body.reading-mode {
+  background-color: #f7f3e8 !important;
+  color: #222 !important;
+}
+
+body.reading-mode .section,
+body.reading-mode .pricing-card,
+body.reading-mode .review-item,
+body.reading-mode .faq-item,
+body.reading-mode .problem-item,
+body.reading-mode .safety-item,
+body.reading-mode .benefit-item,
+body.reading-mode .step-item {
+  background-color: #fffdf6 !important;
+}
+
+/* --------------------------------------------------
+   אנימציית fade-in (מתאימה ל-main.js)
+-------------------------------------------------- */
+
+.fade-in {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+.section,
+.problem-item,
+.safety-item,
+.benefit-item,
+.step-item,
+.pricing-card,
+.review-item,
+.faq-item {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.6s ease;
+}

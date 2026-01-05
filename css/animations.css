@@ -1,0 +1,128 @@
+/* --------------------------------------------------
+   animations.css – אפקטים מיוחדים לאתר BabySave™
+   קובץ נפרד כדי לשמור על סדר וניקיון בקוד
+-------------------------------------------------- */
+
+
+/* --------------------------------------------------
+   Fade-in עדין (לשימוש עם main.js)
+-------------------------------------------------- */
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.7s ease forwards;
+}
+
+
+/* --------------------------------------------------
+   אפקט פופ עדין לכפתורים
+-------------------------------------------------- */
+
+@keyframes buttonPop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+.btn:hover {
+  animation: buttonPop 0.25s ease;
+}
+
+
+/* --------------------------------------------------
+   אפקט הדגשה לכותרות (כניסה רכה)
+-------------------------------------------------- */
+
+@keyframes titleReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1, h2, h3 {
+  animation: titleReveal 0.6s ease;
+}
+
+
+/* --------------------------------------------------
+   אפקט ריחוף עדין על כרטיסים (כמו יתרונות/ביקורות)
+-------------------------------------------------- */
+
+@keyframes cardHover {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-6px); }
+}
+
+.card-hover:hover {
+  animation: cardHover 0.3s ease forwards;
+}
+
+
+/* --------------------------------------------------
+   אפקט הבהוב עדין (לשימוש עתידי אם נרצה)
+-------------------------------------------------- */
+
+@keyframes softBlink {
+  0% { opacity: 1; }
+  50% { opacity: 0.55; }
+  100% { opacity: 1; }
+}
+
+.blink-soft {
+  animation: softBlink 1.8s ease-in-out infinite;
+}
+
+
+/* --------------------------------------------------
+   אפקט גלישה מימין (למקטעים מסוימים)
+-------------------------------------------------- */
+
+@keyframes slideInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-right {
+  animation: slideInRight 0.7s ease forwards;
+}
+
+
+/* --------------------------------------------------
+   אפקט גלישה משמאל (למקטעים אחרים)
+-------------------------------------------------- */
+
+@keyframes slideInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-left {
+  animation: slideInLeft 0.7s ease forwards;
+}

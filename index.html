@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BabySave™ | בייבי סייב™ - מנעול מגנטי חכם לבטיחות תינוקות</title>
+  <meta name="description" content="בייבי סייב™ - מנעול מגנטי חכם לארונות ומגירות, המגן על תינוקות בבית בקלות וביעילות. התקנה פשוטה ללא קידוח, עיצוב נסתר, בטיחות מקסימלית.">
+
+  <!-- קישור לקובצי העיצוב -->
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- אם נרצה מאוחר יותר: <link rel="stylesheet" href="css/animations.css" /> -->
+
+  <!-- גופן בסיסי (אפשר להחליף בהמשך לגופן מותאם) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- כפתור נגישות צף -->
+  <button class="accessibility-btn" aria-label="פתח הגדרות נגישות">
+    ♿
+  </button>
+
+  <!-- כפתור צ'אט צף -->
+  <button class="chat-btn" aria-label="פתח צ'אט חי">
+    💬
+  </button>
+
+  <!-- פס עליון קטן לדירוג / הודעת אמון (אופציונלי) -->
+  <div class="top-bar">
+    <p>בייבי סייב™ - הגנה חכמה לתינוקות בבית</p>
+  </div>
+
+  <!-- כותרת עליונה + תפריט -->
+  <header class="main-header">
+    <div class="container header-container">
+      <div class="logo-area">
+        <!-- כאן תוכל להחליף ללוגו אמיתי (תמונה) -->
+        <span class="logo-main">BabySave™</span>
+        <span class="logo-sub">בייבי סייב™</span>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#product">מוצר</a></li>
+          <li><a href="#safety">בטיחות</a></li>
+          <li><a href="#benefits">יתרונות</a></li>
+          <li><a href="#pricing">מחירים</a></li>
+          <li><a href="#faq">שאלות נפוצות</a></li>
+          <li><a href="#reviews">ביקורות</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a href="#pricing" class="btn btn-primary">הזמן עכשיו</a>
+      </div>
+
+      <!-- תפריט מובייל (נפתח ב-JS) -->
+      <button class="mobile-menu-toggle" aria-label="פתח תפריט">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- אזור הגיבור (Hero) -->
+  <section class="hero-section" id="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <h1>בייבי סייב™ – מנעול מגנטי חכם לארונות ומגירות</h1>
+        <p class="hero-subtitle">
+          הגנה שקטה ונסתרת על התינוק שלך, בלי להרוס את הרהיטים ובלי לשנות את הבית. מנגנון מגנטי חזק, התקנה פשוטה, שקט נפשי להורים.
+        </p>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary">אני רוצה להגן על הבית שלי</a>
+          <a href="#how-it-works" class="btn btn-secondary">איך זה עובד?</a>
+        </div>
+
+        <ul class="hero-bullets">
+          <li>התקנה ללא קידוח או הברגה</li>
+          <li>נעילה נסתרת – הילדים לא רואים, לא פותחים</li>
+          <li>מתאים לרוב סוגי הארונות והמגירות</li>
+        </ul>
+      </div>
+
+      <div class="hero-image">
+        <!-- כאן תשים תמונה של המוצר / משפחה -->
+        <div class="hero-image-placeholder">
+          <span>תמונה של מנעול מגנטי + ארון</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- קטע: הבעיה -->
+  <section class="section section-problem">
+    <div class="container">
+      <div class="section-header">
+        <h2>הבעיה: ארונות פתוחים, סכנות פתוחות</h2>
+        <p>
+          תינוקות סקרנים פותחים ארונות ומגירות בלי להבין את הסכנה. חומרי ניקוי, תרופות, סכינים, כלים כבדים – כל אלה יכולים להיות נגישים תוך שניות.
+        </p>
+      </div>
+
+      <div class="problem-grid">
+        <div class="problem-item">
+          <h3>גישה לחומרים מסוכנים</h3>
+          <p>ארונות עם חומרי ניקוי, תרופות, או סירים כבדים יכולים להפוך למקור סכנה ממשי לתינוק.</p>
+        </div>
+        <div class="problem-item">
+          <h3>פתאום שקט בבית</h3>
+          <p>השקט הזה שכולנו מכירים – לפעמים הוא סימן שמשהו לא טוב עומד לקרות ליד הארון או המגירה.</p>
+        </div>
+        <div class="problem-item">
+          <h3>פתרונות מאולתרים</h3>
+          <p>גומיות, חוטים או מנעולים זולים מחנויות "הכל בשקל" – לרוב לא באמת בטוחים ולא מחזיקים לאורך זמן.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- קטע: הפתרון -->
+  <section class="section section-solution" id="product">
+    <div class="container">
+      <div class="section-header">
+        <h2>הפתרון: בייבי סייב™ – מנעול מגנטי חכם</h2>
+        <p>
+          מערכת נעילה מגנטית נסתרת, המיועדת במיוחד להורים שמחפשים פתרון בטיחותי, אסתטי ופשוט להתקנה.
+        </p>
+      </div>
+
+      <div class="solution-layout">
+        <div class="solution-text">
+          <ul class="feature-list">
+            <li><strong>התקנה ללא קידוח:</strong> מדבקות דו־צדדיות חזקות, ללא חורים, ללא ברגים.</li>
+            <li><strong>נעילה נסתרת:</strong> המנעול מותקן בתוך הארון – הילדים לא רואים, לא משחקים ולא מנסים לפתוח.</li>
+            <li><strong>פתיחה במגנט:</strong> הורה מחזיק מפתח מגנטי קטן, מצמיד לאזור – והארון נפתח.</li>
+            <li><strong>מתאים לרוב הארונות:</strong> עץ, MDF, ארונות מטבח, חדרי ילדים ועוד.</li>
+            <li><strong>עמידות גבוהה:</strong> מנגנון חזק, במיוחד כשיש כמה פתיחות וסגירות ביום.</li>
+          </ul>
+          <a href="#pricing" class="btn btn-primary">בדוק את החבילות שלנו</a>
+        </div>
+        <div class="solution-image">
+          <div class="solution-image-placeholder">
+            <span>הדמיה של מנעול + מגנט</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- קטע: בטיחות / טכנולוגיה -->
+  <section class="section section-safety" id="safety">
+    <div class="container">
+      <div class="section-header">
+        <h2>בטיחות לפני הכל – בלי לוותר על עיצוב</h2>
+        <p>בייבי סייב™ נולד מתוך הצורך לשמור על הילדים בלי להפוך את הבית לשטח תעשייתי מלא ברזלים.</p>
+      </div>
+
+      <div class="safety-grid">
+        <div class="safety-item">
+          <h3>מנגנון מגנטי חזק</h3>
+          <p>טכנולוגיית מגנט מתקדמת המאפשרת נעילה עם התנגדות גבוהה לפתיחה מצד ילדים.</p>
+        </div>
+        <div class="safety-item">
+          <h3>בדיקות איכות</h3>
+          <p>כל יחידה עוברת בדיקות איכות במפעל כדי לוודא שהנעילה יציבה ואחידה.</p>
+        </div>
+        <div class="safety-item">
+          <h3>ללא חלקים חדים</h3>
+          <p>אין אלמנטים בולטים או חדים שהילד יכול להיתקל בהם בזמן משחק בסביבת הארון.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- קטע: יתרונות -->
+  <section class="section section-benefits" id="benefits">
+    <div class="container">
+      <div class="section-header">
+        <h2>למה הורים בוחרים ב־BabySave™?</h2>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <h3>שקט נפשי בבית</h3>
+          <p>ידיעה שהילד לא יכול לפתוח ארונות מסוכנים מעניקה רוגע אמיתי ביום־יום.</p>
+        </div>
+        <div class="benefit-item">
+          <h3>ללא קידוח וללא סימנים</h3>
+          <p>התקנה באמצעות מדבקות חזקות – בלי לפגוע בארונות, ובלי להשאיר חורים.</p>
+        </div>
+        <div class="benefit-item">
+          <h3>פתיחה קלה להורים</h3>
+          <p>עם המפתח המגנטי – פתיחה מהירה ונוחה, בלי להיאבק במנעול.</p>
+        </div>
+        <div class="benefit-item">
+          <h3>עיצוב נסתר</h3>
+          <p>המנגנון מותקן בתוך הארון. כלפי חוץ, הבית יישאר יפה כמו שהוא.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- קטע: איך זה עובד -->
+  <section class="section section-how" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <h2>איך זה עובד בפועל?</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-item">
+          <span class="step-number">1</span>
+          <h3>מדביקים את המנעול</h3>
+          <p>מדביקים את יחידת הנעילה בתוך הארון או המגירה בעזרת מדבקות דו־צדדיות מיוחדות.</p>
+        </div>
+        <div class="step-item">
+          <span class="step-number">2</span>
+          <h3>מכוונים את המגנט</h3>
+          <p>מדביקים את חלק הנעילה הנגדי בדלת, ומוודאים שהסגירה מתבצעת בצורה חלקה.</p>
+        </div>
+        <div class="step-item">
+          <span class="step-number">3</span>
+          <h3>פותחים רק עם המפתח</h3>
+          <p>כדי לפתוח – מצמידים את המפתח המגנטי מבחוץ, המנעול משתחרר והארון נפתח.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- קטע: חבילות מחיר -->
+  <section class="section section-pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2>בחרו את החבילה שמתאימה לבית שלכם</h2>
+        <p>כל חבילה כוללת מנעולים מגנטיים + מפתח מגנטי אחד לפחות.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>חבילת התנסות</h3>
+          <p class="pricing-amount">4 מנעולים</p>
+          <ul>
+            <li>מתאים לדירה קטנה</li>
+            <li>להגנה על ארון מרכזי אחד</li>
+            <li>כולל מפתח מגנטי 1</li>
+          </ul>
+          <a href="#" class="btn btn-primary">בחר חבילת 4</a>
+        </div>
+
+        <div class="pricing-card pricing-card-featured">
+          <div class="badge">הכי פופולרית</div>
+          <h3>הגנה מלאה</h3>
+          <p class="pricing-amount">8 מנעולים</p>
+          <ul>
+            <li>מתאים לרוב המשפחות</li>
+            <li>מכסה כמה ארונות ומגירות</li>
+            <li>כולל 2 מפתחות מגנטיים</li>
+          </ul>
+          <a href="#" class="btn btn-primary">בחר חבילת 8</a>
+        </div>
+
+        <div class="pricing-card">
+          <h3>הגנה מורחבת</h3>
+          <p class="pricing-amount">12 מנעולים</p>
+          <ul>
+            <li>מתאים לבתים גדולים</li>
+            <li>מטבח, חדרי ילדים, חדר שירות</li>
+            <li>כולל 2–3 מפתחות מגנטיים</li>
+          </ul>
+          <a href="#" class="btn btn-primary">בחר חבילת 12</a>
+        </div>
+      </div>
+
+      <p class="pricing-note">
+        * בהמשך נחבר את הכפתורים לעמוד תשלום חיצוני (Gumroad או פתרון אחר).
+      </p>
+    </div>
+  </section>
+
+  <!-- קטע: ביקורות -->
+  <section class="section section-reviews" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <h2>מה הורים מספרים על בייבי סייב™</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-item">
+          <p class="review-text">
+            "סוף סוף פתרון שלא הורס את הארונות ולא נראה כמו מוצר תעשייתי. הילדה פשוט הפסיקה לנסות לפתוח את הארון מתישהו."
+          </p>
+          <p class="review-author">נועה, אמא לשתיים</p>
+        </div>
+        <div class="review-item">
+          <p class="review-text">
+            "ההתקנה הייתה הרבה יותר פשוטה ממה שחששתי. 20 דקות והמטבח בטוח. שקט נפשי שווה הכל."
+          </p>
+          <p class="review-author">יוגב, אבא טרי</p>
+        </div>
+        <div class="review-item">
+          <p class="review-text">
+            "אהבתי שזה נסתר. הבית נראה אותו דבר, רק הרבה יותר בטוח. המפתח המגנטי עובד מעולה."
+          </p>
+          <p class="review-author">מירב, סבתא לנכד ראשון</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- קטע: שאלות נפוצות -->
+  <section class="section section-faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <h2>שאלות נפוצות</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>האם המנעול מתאים לכל סוגי הארונות?</h3>
+          <p>המנעול מתאים לרוב הארונות והמגירות מעץ, MDF וחומרים דומים. במקרים מיוחדים ניתן לבדוק התאמה מראש.</p>
+        </div>
+        <div class="faq-item">
+          <h3>צריך לקדוח כדי להתקין?</h3>
+          <p>לא. ההתקנה מתבצעת בעזרת מדבקות דו־צדדיות חזקות, ללא קידוח וללא ברגים.</p>
+        </div>
+        <div class="faq-item">
+          <h3>מה קורה אם מאבדים את המפתח המגנטי?</h3>
+          <p>ניתן להזמין מפתח מגנטי נוסף. מומלץ לשמור אחד במקום קבוע וזמין.</p>
+        </div>
+        <div class="faq-item">
+          <h3>איך מנקים את האזור אחרי הסרה?</h3>
+          <p>ניתן להסיר בעדינות את המדבקות ולנקות שאריות עם חומר המתאים לניקוי דבקים (ללא שריטות).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- קטע: קריאה לסיום -->
+  <section class="section section-final-cta">
+    <div class="container final-cta-container">
+      <h2>מוכנים להפוך את הבית שלכם לבטוח יותר?</h2>
+      <p>תוך כמה דקות של התקנה – הארונות המסוכנים הופכים מוגנים, ואתם מרוויחים שקט נפשי.</p>
+      <a href="#pricing" class="btn btn-primary btn-large">אני רוצה להזמין בייבי סייב™</a>
+    </div>
+  </section>
+
+  <!-- פוטר -->
+  <footer class="main-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <h3>BabySave™ | בייבי סייב™</h3>
+        <p>הגנה חכמה ופשוטה על תינוקות בבית.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>קישורים שימושיים</h4>
+        <ul>
+          <li><a href="terms.html">תנאי שימוש</a></li>
+          <li><a href="privacy.html">מדיניות פרטיות</a></li>
+          <li><a href="refunds.html">מדיניות החזרות</a></li>
+          <li><a href="accessibility.html">נגישות</a></li>
+          <li><a href="contact.html">צור קשר</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>שירות לקוחות</h4>
+        <ul>
+          <li>צ'אט חי באתר</li>
+          <li>טלפון: (להוסיף מספר בהמשך)</li>
+          <li>דוא"ל: (להוסיף כתובת בהמשך)</li>
+        </ul>
+      </div>
+
+      <div class="footer-consent">
+        <h4>עוגיות והגנת מידע</h4>
+        <ul>
+          <li>האתר עושה שימוש בעוגיות לשיפור חוויית הגלישה.</li>
+          <li><a href="privacy.html">לקריאת מדיניות הפרטיות</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 BabySave™ | בייבי סייב™ – כל הזכויות שמורות.</p>
+    </div>
+  </footer>
+
+  <!-- קובצי JavaScript -->
+  <script src="js/main.js"></script>
+  <script src="js/chat.js"></script>
+  <script src="js/accessibility.js"></script>
+</body>
+</html>
